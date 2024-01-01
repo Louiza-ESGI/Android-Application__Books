@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple">#A135A4</color>
+    <color name="green">#17270B</color>
+    <color name="gray_green">#5C9447</color>
+    <color name="dark_pink">#A69292</color>
+    <color name="light_gray"> #6A6969</color>
+    <color name="pink">#AF7D7D</color>
+    <color name="garnet">#422626</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

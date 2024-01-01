@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/garnet"
+    >
+
+    <LinearLayout
+        android:layout_width="161dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="120dp"
+        android:layout_marginTop="40dp">
+
+        <Button
+            android:id="@+id/add_image_button"
+            android:layout_width="73dp"
+            android:layout_height="72dp"
+            android:background="@color/purple"
+            android:text="add image"
+            android:textColor="@color/white"
+            app:srcCompat="@drawable/add_photo"
+            tools:ignore="SpeakableTextPresentCheck"
+            tools:layout_editor_absoluteX="40dp"
+            tools:layout_editor_absoluteY="167dp" />
+
+        <ImageView
+            android:id="@+id/uploaded_image"
+            android:layout_width="86dp"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+            android:src="@drawable/bookpreview"
+            tools:ignore="ContentDescription" />
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/title_book"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="40dp"
+        android:layout_marginTop="10dp"
+        android:backgroundTint="@color/light_gray"
+        android:hint="@string/name_and_author_of_the_book"
+        android:textColorHint="@color/light_gray"
+        android:textStyle="bold|italic"
+        tools:layout_editor_absoluteX="105dp"
+        tools:layout_editor_absoluteY="43dp" />
+
+    <EditText
+        android:id="@+id/summary"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:hint="@string/summary_text"
+        android:textColorHint="@color/light_gray"
+        android:backgroundTint="@color/light_gray"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="40dp"
+        android:autofillHints="" />
+
+    <EditText
+        android:id="@+id/name_show"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="40dp"
+        android:layout_marginTop="20dp"
+        android:autofillHints=""
+        android:backgroundTint="@color/light_gray"
+        android:hint="@string/genre"
+        android:textColorHint="@color/light_gray"
+        tools:ignore="TextFields" />
+
+    <EditText
+        android:id="@+id/rating"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="40dp"
+        android:layout_marginTop="20dp"
+        android:autofillHints=""
+        android:backgroundTint="@color/light_gray"
+        android:hint="@string/rating_5"
+        android:textColorHint="@color/light_gray"
+        tools:ignore="TextFields" />
+
+    <EditText
+        android:id="@+id/personnal_thoughts"
+        android:layout_width="wrap_content"
+        android:layout_height="102dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="40dp"
+        android:layout_marginTop="20dp"
+        android:hint="@string/thoughts_text"
+        android:textColorHint="@color/light_gray"
+        android:backgroundTint="@color/light_gray"
+        tools:ignore="TextFields" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <Button
+            android:id="@+id/return_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="40dp"
+            android:layout_marginTop="20dp"
+            android:background="@color/gray_green"
+            android:text="@string/retour"
+            android:textColor="#000000"
+            tools:layout_editor_absoluteX="319dp"
+            tools:layout_editor_absoluteY="655dp" />
+
+        <Button
+            android:id="@+id/save_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="160dp"
+            android:layout_marginTop="20dp"
+            android:background="@color/purple"
+            android:text="@string/save"
+            android:textColor="@color/white"
+            tools:layout_editor_absoluteX="319dp"
+            tools:layout_editor_absoluteY="655dp" />
+
+
+    </LinearLayout>
+
+
+</LinearLayout>
+

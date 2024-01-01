@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="100dp"
+    android:layout_height="match_parent"
+    android:layout_marginLeft="@dimen/default_margin"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="5dp"
+    tools:ignore="MissingClass,RtlHardcoded">
+
+    <ImageView
+        android:id="@+id/image_item"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:scaleType="fitCenter"
+        android:adjustViewBounds="true"
+        android:src="@drawable/septansapres"
+        tools:ignore="ContentDescription" />
+
+    <ImageView
+        android:id="@+id/star"
+        android:layout_width="35dp"
+        android:layout_height="35dp"
+        android:src="@drawable/unlike"
+        app:tint="@color/white"
+
+        tools:ignore="ContentDescription" />
+
+
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">My Book Journal</string>
+    <string name="enter_button">ENTER</string>
+    <string name="test_button">TEST</string>
+    <string name="lus">LIVRES DEJA LUS</string>
+    <string name="a_lire">LIVRES A LIRE</string>
+    <string name="citations">CITATIONS</string>
+    <string name="retour">RETOUR</string>
+
+
+    <!-- Page de connexion -->
+    <string name="connexion">Log in</string>
+    <string name="email">Email Adress</string>
+    <string name="password">Password</string>
+    <string name="log_in">To log in</string>
+    <string name="forgot_password">Forgot password ?</string>
+    <string name="sign_in">To sign in</string>
+    <string name="ou">OR</string>
+
+    <!-- page d'accueil -->
+    <string name="home">Home</string>
+    <string name="all_books">All</string>
+    <string name="read">Read</string>
+    <string name="ongoing">Ongoing</string>
+    <string name="to_read">To read</string>
+    <string name="no_memory">No memory</string>
+    <string name="add_memory">Please add your first memory by tapping the + button below</string>
+    <string name="logout">Log out</string>
+    <string name="date">Date</string>
+    <string name="book">Book</string>
+    <string name="title">Name and Author</string>
+    <string name="rating">Rating</string>
+    <string name="rating_text">Rating of the book</string>
+    <string-array name="list">
+        <item>list : Read</item>
+        <item>list : Ongoing</item>
+        <item>list : To read</item>
+    </string-array>
+    <string name="list_text">List where the book goes</string>
+
+
+    <!-- page d'ajout -->
+    <string name="genre">Genre :</string>
+    <string name="summary">Summary :</string>
+    <string name="summary_text">Write your own summary here</string>
+    <string name="related_pics">Related pictures :</string>
+    <string name="thoughts">Personnal thoughts :</string>
+    <string name="thoughts_text">Write here your favorite quotes and characters and everything you likes/disliked about this book</string>
+    <string name="save">Save :</string>
+    <string name="name_and_author_of_the_book">Name and author of the book</string>
+    <string name="rating_5">rating/5</string>
+    <string name="delete">DELETE</string>
+
+
+</resources>
